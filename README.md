@@ -27,7 +27,7 @@ AvaCloud API documentation can be found [here](https://docs.avacloud.io/encrypte
 - **Built-in Compliance**: Supports external and rotatable auditors, ensuring regulatory compliance.
 
 
-- **Dual-Mode Operation**: Supports both creating new private tokens and converting existing ERC-20 tokens their private versions.
+- **Dual-Mode Operation**: Supports both creating new private tokens and converting existing ERC-20 tokens into their private versions.
 
 - **Zero-Knowledge Proofs**: Uses efficient zk-SNARKs to validate statements without revealing sensitive information.
 
@@ -70,7 +70,7 @@ The eERC protocol consists of several key components:
 
 - **AuditorManager**: Provides auditor-related functionality for compliance.
   - Manages auditor permissions
-  - Stores auditor address with it's public key
+  - Stores the auditor address with its public key
 
 ### Cryptographic Components
 
@@ -81,6 +81,7 @@ The eERC protocol consists of several key components:
   - **Registration Circuit**: Validates user registration
   - **Mint Circuit**: Verifies minting operations
   - **Transfer Circuit**: Validates private transfers
+  - **Burn Circuit**: Verifies private burn operations (standalone mode)
   - **Withdraw Circuit**: Verifies withdrawal operations
 
 ### Operation Modes
