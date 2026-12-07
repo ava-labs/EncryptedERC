@@ -1,0 +1,23 @@
+[package]
+name = "pq-eerc"
+version = "0.1.0"
+edition = "2024"
+publish = false
+
+[features]
+parallel = ["p3-dft/parallel"]
+
+[dependencies]
+p3-air = "=0.8.0"
+p3-challenger = "=0.8.0"
+p3-commit = "=0.8.0"
+p3-dft = "=0.8.0"
+p3-field = "=0.8.0"
+p3-fri = "=0.8.0"
+p3-goldilocks = "=0.8.0"
+p3-matrix = "=0.8.0"
+p3-merkle-tree = "=0.8.0"
+p3-symmetric = "=0.8.0"
+p3-uni-stark = "=0.8.0"
+rand = "0.10"
+sha3 = "=0.12.0"
